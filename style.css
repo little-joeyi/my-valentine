@@ -1,0 +1,39 @@
+/* 1. Make the whole screen pink and center everything */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffeef2; /* Soft pastel pink */
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* 2. Style the question text */
+h1 {
+    color: #d63447; /* Romantic red */
+    margin-bottom: 20px;
+}
+
+/* 3. Style both buttons to look rounded and neat */
+button {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px; /* Makes them rounded */
+    cursor: pointer;
+    margin: 0 10px; /* Puts space between the two buttons */
+}
+
+/* 4. Make the Yes button green */
+#yes-btn {
+    background-color: #4caf50;
+    color: white;
+}
+
+/* 5. Make the No button red */
+#no-btn {
+    background-color: #f44336;
+    color: white;
+}
